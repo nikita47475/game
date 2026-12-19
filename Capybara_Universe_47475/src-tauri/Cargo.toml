@@ -1,0 +1,16 @@
+[package]
+name = "capybara-universe-47475"
+version = "1.0.0"
+description = "Capybara Universe - 47475 WebView client"
+edition = "2021"
+[lib]
+name = "capybara_universe_47475_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-deep-link = "2"
+url = "2"
+[target.'cfg(any(target_os = "macos", windows, target_os = "linux"))'.dependencies]
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
