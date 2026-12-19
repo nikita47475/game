@@ -1,6 +1,6 @@
 {
   "name": "capybara-universe-47475",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Cross-platform WebView client for Capybara Universe - 47475",
   "scripts": { "build": "node scripts/prepare-dist.mjs", "tauri": "tauri" },
