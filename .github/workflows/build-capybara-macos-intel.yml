@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: 22
       - uses: dtolnay/rust-toolchain@stable
+      # Uses the real crowned-cap ybara PNG asset; Tauri generates the macOS ICNS from it.
       - name: Verify official Capybara Universe PNG icon
         run: |
           python -c "from pathlib import Path; import struct; p=Path('Capybara_Universe_47475/assets/capybara-icon.png'); b=p.read_bytes(); assert b[:8] == bytes([137,80,78,71,13,10,26,10]); w,h=struct.unpack('>II', b[16:24]); assert w == 160 and h == 160; print(f'Official app icon OK: {w}x{h}, {len(b)} bytes')"
