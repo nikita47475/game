@@ -1,33 +1,73 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Capybara Universe - 47475",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "identifier": "com.company47475.capybarauniverse",
-  "build": { "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
   "app": {
-    "windows": [{
-      "label": "main",
-      "title": "Capybara Universe - 47475",
-      "url": "https://clicker.company47475.com/?capybara_app=1",
-      "width": 1200, "height": 800, "minWidth": 360, "minHeight": 600,
-      "center": true, "resizable": true, "fullscreen": false
-    }],
-    "security": { "csp": null }
+    "windows": [
+      {
+        "label": "main",
+        "title": "Capybara Universe - 47475",
+        "url": "https://clicker.company47475.com/?capybara_app=1",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 360,
+        "minHeight": 600,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
   },
   "bundle": {
-    "active": true, "targets": "all", "category": "Game",
+    "active": true,
+    "targets": "all",
+    "category": "Game",
     "shortDescription": "Capybara Universe game client",
     "longDescription": "Official WebView client for Capybara Universe - 47475.",
-    "android": { "minSdkVersion": 24 },
-    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"]
+    "android": {
+      "minSdkVersion": 24
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
   },
   "plugins": {
     "deep-link": {
       "mobile": [
-        { "scheme": ["capybara-universe"], "appLink": false },
-        { "scheme": ["https"], "host": "clicker.company47475.com", "pathPrefix": ["/match"], "appLink": true }
+        {
+          "scheme": [
+            "capybara-universe"
+          ],
+          "appLink": false
+        },
+        {
+          "scheme": [
+            "https"
+          ],
+          "host": "clicker.company47475.com",
+          "pathPrefix": [
+            "/match"
+          ],
+          "appLink": true
+        }
       ],
-      "desktop": { "schemes": ["capybara-universe"] }
+      "desktop": {
+        "schemes": [
+          "capybara-universe"
+        ]
+      }
     }
   }
 }
